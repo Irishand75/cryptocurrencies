@@ -1,2 +1,3 @@
-# cryptocurrencies
-Cryptocurrencies, including Euro (€)
+# Cryptocurrencies
+
+Euro (€)
